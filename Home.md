@@ -9,11 +9,7 @@ Flux is a Minecraft mod that provides item processing and world interacting mach
 - [[Ingots]]
 - [[Dusts]]
 - [[Grits]]
-- [[Swords]]
-- [[Shovels]]
-- [[Pickaxes]]
-- [[Axes]]
-- [[Hoes]]
+- [[Tools]]
 
 **Blocks:**
 - [[Flux Generator]]
