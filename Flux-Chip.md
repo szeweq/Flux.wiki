@@ -4,4 +4,4 @@
 
 Energy value is used to recalculate machine energy usage. The lower the percentage, the less energy is used.
 
-Speed value determines how fast an item is processed. A higher percentage means faster processing.
+Speed value determines how fast an item is processed. A higher percentage means faster processing. Speed also multiplies energy usage.
