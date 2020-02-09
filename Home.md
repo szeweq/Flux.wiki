@@ -1,8 +1,8 @@
 Welcome to the Flux wiki!
 
-Flux is a Minecraft mod that provides item processing and world interacting machines. Addidional tools and materials are also included in this mod.
+**Flux** is a Minecraft mod that provides item processing and world interacting machines. Addidional tools and materials are also included in this mod.
 
-**Items:**
+## Items
 - [[Flux Tool]]
 - [[Machine Base]]
 - [[Flux Chip]]
@@ -11,11 +11,12 @@ Flux is a Minecraft mod that provides item processing and world interacting mach
 - [[Grits]]
 - [[Tools]]
 
-**Blocks:**
+## Blocks
 - [[Flux Generator]]
-- [[Grinding Mill]]
-- [[Alloy Caster]]
-- [[Washer]]
+- [[Grinding Mill]] (Grinding)
+- [[Alloy Caster]] (Alloying)
+- [[Washer]] (Washing)
+- [[Compactor]] (Compacting)
 - [[Digger]]
 - [[Farmer]]
 - [[Butcher]]
@@ -25,11 +26,5 @@ Flux is a Minecraft mod that provides item processing and world interacting mach
 - [[Ores]]
 - [[Metal Blocks]]
 
-**Recipes:**
-- [[Grinding]]
-- [[Alloying]]
-- [[Washing]]
-- [[Compacting]]
-
-**Villagers:**
+## Villagers
 - [[Flux Engineer]]
