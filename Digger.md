@@ -1,0 +1,3 @@
+![Digger front texture](https://raw.githubusercontent.com/Szewek/Flux/master/src/main/resources/assets/flux/textures/block/digger.png)
+
+**Digger** - machine for gathering materials (ores, gems etc.) in a 5-block radius beneath its Y level. It digs every block that is not dirt, stone or cobblestone (checking block tags). It requires an external inventory (like a chest) next to it. It uses 200 F per block (this can be changed at `diggerEnergyUsage` field in Flux configuration file).
