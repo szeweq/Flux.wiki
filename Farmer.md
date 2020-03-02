@@ -1,0 +1,3 @@
+![Farmer front texture](https://raw.githubusercontent.com/Szewek/Flux/master/src/main/resources/assets/flux/textures/block/farmer.png)
+
+**Farmer** - machine for automated crop farming. It harvests and replants crops on a 5-block radius at the same Y level. It requires external inventory (like a chest) next to the machine. Farmer uses 100 F per crop (this can be changed at `farmerEnergyUsage` field in Flux configuration file).
