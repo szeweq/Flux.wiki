@@ -23,9 +23,10 @@ Welcome to the Flux wiki!
 - [[Mob Pounder]]
 - [[Item Absorber]]
 - [[Energy Cable]]
-- [[Multifactory]]
 - [[Online Market]]
 - [[Recipe Research Table]]
+- [[Signal Controller]]
+- [[Interactor Rail]]
 - [[Ores]]
 - [[Metal Blocks]]
 
