@@ -1,6 +1,6 @@
 Welcome to the Flux wiki!
 
-**Flux** is a Minecraft mod that provides item processing and world interacting machines. Addidional tools and materials are also included in this mod.
+**Flux Machinery** is a Minecraft mod that provides item processing and world interacting machines. Addidional tools and materials are also included in this mod.
 
 ## Items
 - [[Flux Tool]]
