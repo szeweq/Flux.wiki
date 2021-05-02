@@ -3,7 +3,6 @@ Welcome to the Flux wiki!
 **Flux Machinery** is a Minecraft mod that provides item processing and world interacting machines. Addidional tools and materials are also included in this mod.
 
 ## Items
-- [[Flux Tool]]
 - [[Machine Base]]
 - [[Flux Chip]]
 - [[Ingots]]
